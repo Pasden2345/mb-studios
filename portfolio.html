@@ -4,12 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio | MB Studios</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header></header>
-  <main></main>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main">
+      <a class="brand" href="index.html">MB Studios</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-cta" href="contact.html">Let’s Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="work" aria-labelledby="work-title">
+      <p class="hero-label">Selected work</p>
+      <h1 id="work-title">Projects Built with Purpose.</h1>
+      <article class="project">
+        <div class="project-image">
+          <img src="assets/images/haven-preview.png" alt="Homepage of THE HAVEN boutique hotel website">
+        </div>
+        <div class="project-info">
+          <p class="project-badge">Self-Initiated Concept</p>
+          <h2>THE HAVEN – Boutique Hotel &amp; Suites</h2>
+          <p>A website concept for a boutique hotel in Lagos, designed to feel warm and elegant while making rooms and reservations easy to explore.</p>
+          <ul class="project-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <a class="button button-primary" href="PASTE-HAVEN-LINK-HERE" target="_blank" rel="noopener">View Live Project</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
   <footer></footer>
 </body>
 </html>
