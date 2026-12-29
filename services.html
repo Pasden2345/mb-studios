@@ -4,12 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services | MB Studios</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header></header>
-  <main></main>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main">
+      <a class="brand" href="index.html">MB Studios</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-cta" href="contact.html">Let’s Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="work" aria-labelledby="page-title">
+      <p class="hero-label">Our services</p>
+      <h1 id="page-title">How We Can Help.</h1>
+      <ul class="service-grid">
+        <li class="service-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+          <h3>Website Development</h3>
+          <p>A new website built around your goals, ready for phones, tablets and computers.</p>
+          <a href="contact.html">Enquire now</a>
+        </li>
+        <li class="service-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5L4 8M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></svg>
+          <h3>Website Redesign</h3>
+          <p>A fresh layout and smoother experience for a website that feels outdated.</p>
+          <a href="contact.html">Enquire now</a>
+        </li>
+        <li class="service-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M9 17h6"/></svg>
+          <h3>Landing Page Development</h3>
+          <p>A single focused page for a product, event or offer, with one clear action.</p>
+          <a href="contact.html">Enquire now</a>
+        </li>
+        <li class="service-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg>
+          <h3>Website Maintenance</h3>
+          <p>Content updates, fixes and checks to keep your website working well.</p>
+          <a href="contact.html">Enquire now</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
   <footer></footer>
 </body>
 </html>
