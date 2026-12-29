@@ -102,4 +102,41 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
   .nav-links { flex-direction: column; gap: 4px; }
   .nav-links a { width: fit-content; }
   .nav-cta { text-align: center; }
+  /* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+.hero-label { margin: 0 0 16px; color: var(--blue); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.hero h1 { margin: 0; font-size: clamp(2.2rem, 4.6vw, 3.6rem); font-weight: 800; line-height: 1.12; }
+.hero-intro { max-width: 52ch; margin: 24px 0 32px; color: var(--muted); font-size: 1.1rem; line-height: 1.7; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 16px; }
+.button { padding: 14px 26px; border: 1px solid transparent; border-radius: 8px; color: var(--text); font-weight: 700; text-align: center; text-decoration: none; transition: box-shadow 0.2s, border-color 0.2s; }
+.button-primary { background: var(--purple); }
+.button-primary:hover { box-shadow: 0 0 24px rgba(124, 44, 240, 0.7); }
+.button-secondary { border-color: rgba(255, 255, 255, 0.25); }
+.button-secondary:hover { border-color: var(--blue); }
+
+/* Abstract website graphic */
+.hero-art { position: relative; width: 100%; max-width: 440px; justify-self: center; }
+.window { padding: 20px; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 16px; background: #11111A; box-shadow: 0 0 80px rgba(124, 44, 240, 0.3); }
+.dots { display: flex; gap: 6px; margin-bottom: 18px; }
+.dots i { width: 9px; height: 9px; border-radius: 50%; background: #44445A; }
+.block { border-radius: 8px; background: #1D1D2C; }
+.banner { height: 130px; margin-bottom: 18px; background: linear-gradient(120deg, var(--purple), var(--blue)); }
+.line { height: 10px; margin-bottom: 10px; border-radius: 5px; background: #2A2A3D; }
+.short { width: 60%; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+.tiles .block { height: 64px; }
+.chip { position: absolute; right: -8px; bottom: -20px; padding: 14px 18px; border: 1px solid var(--blue); border-radius: 12px; background: var(--bg); color: var(--blue); font-weight: 800; }
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; padding: 56px 24px 72px; }
+  .button { width: 100%; }
+}
 }
