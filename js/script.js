@@ -18,12 +18,10 @@ if (toggle && menu) {
     if (event.key === 'Escape') setMenu(false);
   });
 
-  // Close the menu when a link is chosen
   menu.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => setMenu(false));
   });
 
-  // Reset the menu when the screen becomes desktop size
   window.matchMedia('(min-width: 769px)').addEventListener('change', (event) => {
     if (event.matches) setMenu(false);
   });
