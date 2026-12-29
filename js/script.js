@@ -26,3 +26,20 @@ if (toggle && menu) {
     if (event.matches) setMenu(false);
   });
 }
+// Fade sections in as they scroll into view
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('shown');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.services h2, .service-card, .project, .contact-card').forEach((item) => {
+    item.classList.add('reveal');
+    observer.observe(item);
+  });
+}
