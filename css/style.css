@@ -172,3 +172,26 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
 @media (prefers-reduced-motion: reduce) {
   .hero-text > *, .hero-art, .scroll-cue::after { animation: none; }
 }
+/* Portfolio */
+.work { max-width: 1200px; margin: 0 auto; padding: 80px 24px 96px; }
+.work h1 { margin: 0 0 48px; font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; }
+.project { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 40px; padding: 28px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 18px; background: #11111A; transition: border-color 0.2s, box-shadow 0.2s; }
+.project:hover, .project:focus-within { border-color: var(--purple); box-shadow: 0 0 40px rgba(124, 44, 240, 0.25); }
+.project-image { overflow: hidden; border-radius: 12px; }
+.project-image img { width: 100%; transition: transform 0.4s; }
+.project:hover img { transform: scale(1.03); }
+.project-badge { display: inline-block; margin: 0 0 16px; padding: 6px 14px; border: 1px solid var(--blue); border-radius: 999px; color: var(--blue); font-size: 0.85rem; font-weight: 700; }
+.project h2 { margin: 0 0 16px; font-size: 1.6rem; line-height: 1.25; }
+.project-info > p { color: var(--muted); line-height: 1.7; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 32px; padding: 0; list-style: none; }
+.project-tags li { padding: 6px 12px; border-radius: 6px; background: #1D1D2C; font-size: 0.85rem; }
+.project-info .button { display: inline-block; }
+
+@media (max-width: 768px) {
+  .project { grid-template-columns: 1fr; gap: 24px; padding: 18px; }
+  .project-info .button { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project, .project-image img { transition: none; }
+  .project:hover img { transform: none; }
+}
