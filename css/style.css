@@ -195,3 +195,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
   .project, .project-image img { transition: none; }
   .project:hover img { transform: none; }
 }
+/* Contact */
+.contact { max-width: 720px; margin: 0 auto; padding: 80px 24px 96px; text-align: center; }
+.contact h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+.contact-intro { margin: 20px 0 32px; color: var(--muted); font-size: 1.1rem; line-height: 1.7; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.contact-details { margin: 24px 0 48px; color: var(--muted); line-height: 1.9; overflow-wrap: anywhere; }
+.contact-card { padding: 28px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; background: #11111A; text-align: left; }
+.contact-card h2 { margin: 0 0 16px; font-size: 1.25rem; }
+.contact-card ul { margin: 0; padding-left: 20px; color: var(--muted); line-height: 2; }
